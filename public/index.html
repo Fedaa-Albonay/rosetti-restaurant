@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Rosetti Restaurant — premium Italian restaurant, online ordering, reservations, chef menu and delivery." />
+  <meta name="keywords" content="Rosetti Restaurant, Italian restaurant, pizza, pasta, reservation, food delivery" />
+  <title>Rosetti Restaurant | Premium Italian Dining</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise"></div>
+
+  <header class="site-header" id="top">
+    <a href="#top" class="brand" aria-label="Rosetti home">
+      <span class="brand-mark">R</span>
+      <span>Rosetti</span>
+    </a>
+
+    <nav class="nav" id="nav">
+      <a href="#menu">Menu</a>
+      <a href="#experience">Experience</a>
+      <a href="#reservation">Reservation</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#order" class="header-cta">Order now</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu">☰</button>
+  </header>
+
+  <main>
+    <section class="hero section-shell">
+      <div class="hero-copy reveal">
+        <span class="kicker">Authentic Italian Kitchen</span>
+        <h1>Healthy Italian food, served with luxury taste.</h1>
+        <p>
+          Rosetti brings wood-fired pizza, handmade pasta and fresh Mediterranean dishes
+          into a premium dark restaurant experience built for delivery and reservations.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#menu">Explore Menu</a>
+          <a class="btn btn-outline" href="#reservation">Book a Table</a>
+        </div>
+
+        <div class="trust-row" aria-label="Restaurant highlights">
+          <div><strong>4.9</strong><span>Guest rating</span></div>
+          <div><strong>30 min</strong><span>Fast delivery</span></div>
+          <div><strong>Fresh</strong><span>Daily ingredients</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="orb orb-one"></div>
+        <div class="orb orb-two"></div>
+        <figure class="pizza-stage">
+          <img src="https://images.unsplash.com/photo-1594007654729-407eedc4be65?auto=format&fit=crop&w=1100&q=90" alt="Rosetti signature pizza with basil and olives" />
+        </figure>
+        <aside class="floating-card delivery-card">
+          <span>Delivery</span>
+          <strong>Hot & fresh</strong>
+          <small>Prepared after your order</small>
+        </aside>
+        <aside class="floating-card chef-card">
+          <span>Chef pick</span>
+          <strong>Truffle Pizza</strong>
+          <small>AED 66</small>
+        </aside>
+      </div>
+    </section>
+
+    <section class="order-panel section-shell" id="order">
+      <div class="panel-copy reveal">
+        <span class="kicker">Quick Order</span>
+        <h2>Send your order directly to the kitchen.</h2>
+        <p>Clean full-stack form connected to Express API. Orders are validated and stored in memory for the demo.</p>
+      </div>
+      <form class="glass-form reveal" id="orderForm">
+        <div class="form-grid">
+          <label>Full name<input name="name" required placeholder="Fedaa Al-Bunai" /></label>
+          <label>Phone<input name="phone" required placeholder="+971 50 000 0000" /></label>
+          <label class="wide">Order details<input name="items" required placeholder="1 Truffle Pizza, 1 Tiramisu" /></label>
+          <label class="wide">Delivery address<input name="address" required placeholder="Abu Dhabi, UAE" /></label>
+        </div>
+        <button class="btn btn-primary" type="submit">Submit Order</button>
+        <p class="form-message" id="orderMsg"></p>
+      </form>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-head reveal">
+        <span class="kicker">Signature Menu</span>
+        <h2>Chef recommended dishes</h2>
+        <p>Elegant cards, real API data, responsive layout and professional spacing.</p>
+      </div>
+      <div class="menu-grid" id="menuGrid"></div>
+    </section>
+
+    <section class="experience section-shell" id="experience">
+      <div class="experience-image reveal">
+        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1000&q=90" alt="Luxury restaurant interior" />
+      </div>
+      <div class="experience-copy reveal">
+        <span class="kicker">Rosetti Experience</span>
+        <h2>A modern Italian atmosphere, not a beginner layout.</h2>
+        <p>
+          The layout uses clear hierarchy, balanced spacing, layered cards, premium typography,
+          responsive sections and dark luxury colors inspired by the reference image.
+        </p>
+        <div class="feature-list">
+          <article><b>01</b><span>Semantic HTML and SEO structure</span></article>
+          <article><b>02</b><span>Express backend with API endpoints</span></article>
+          <article><b>03</b><span>Responsive mobile-first interface</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="reservation" id="reservation">
+      <form class="reservation-card reveal" id="reserveForm">
+        <span class="kicker">Reservation</span>
+        <h2>Book your table</h2>
+        <label>Full name<input name="name" required placeholder="Your name" /></label>
+        <label>Phone<input name="phone" required placeholder="Phone number" /></label>
+        <label>Date & time<input name="date" type="datetime-local" required /></label>
+        <label>Guests<input name="guests" type="number" min="1" max="20" required placeholder="2" /></label>
+        <button class="btn btn-primary" type="submit">Confirm Reservation</button>
+        <p class="form-message" id="reserveMsg"></p>
+      </form>
+      <div class="reservation-copy reveal">
+        <span class="kicker">Private Dining</span>
+        <h2>Perfect for family dinners and premium evenings.</h2>
+        <p>Warm lighting, dark wood, fresh herbs and Italian details designed in a professional restaurant style.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div>
+      <a href="#top" class="brand"><span class="brand-mark">R</span><span>Rosetti</span></a>
+      <p>Premium Italian restaurant full-stack project.</p>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <p>hello@rosetti.com</p>
+      <p>+971 50 000 0000</p>
+    </div>
+    <div>
+      <h3>Hours</h3>
+      <p>Daily: 11:00 AM — 12:00 AM</p>
+      <p>Abu Dhabi, UAE</p>
+    </div>
+    <div class="copyright">
+      <p>
+        © 2026 Rosetti Restaurant. All Rights Reserved.
+      </p>
+      <p>
+        Designed & Developed by <strong>Fedaa Albonay</strong>
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
